@@ -1,0 +1,5 @@
+Education ABC was founded by Arjeta Hyseni, in 2010.
+Education ABC SHPK, formerly Qendra ABC is an education institution that prepare kids for school (age 0-6), also an after-school program is available (age 6-12), also last year a software course was added  as a main priority because we as an institution think that technology is beneficial to our kids.
+170 kids attend our institution from age 9-12, 27 employees work in our institution.
+After having  a conversation with my parents, they gave me an idea what kind of software was needed for the business in order to minimize their working hours and be beneficial for them.
+And after searching and thinking i though php would fit the most as main back-end and html/css/js/json would work fine for the front since our team also have a lot of knowledge on the php and the other languages.
