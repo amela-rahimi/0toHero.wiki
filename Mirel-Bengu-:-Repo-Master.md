@@ -1,0 +1,19 @@
+
+Week 3 (April 1, 2020)
+•	I searched for information for best kindergarden in the world and noticed that they have created software for everyone's benefit.
+•	Good software is the modern age kindergarten management system as it can allow you to organize large amounts of information and track important figures for each of the children using your facility. There are many great solutions for garden nursery service, but the best are designed by computer companies that have put serious time and consideration into education.
+•	Also finished setting up accounts of github, became familiar with the system and joined to the project repository.
+•	As we thought last week we would go with PHP for the back end and use csc, html, javascript, bootstrap and json for the frontend . The database used will be SQlite.
+Week 2 (March 18, 2020)
+•	Discussions we managed to do something.
+•	Our project would be about solving the problems of a kindergarden. 
+•	The kindergarden that we would solve the problems was Uilliam's family.
+•	We decided our group name to be 0toHero.
+•	At the next meeting we discussed division of duties and my job was Repo master.
+•	To help everyone setup thir git.
+•	All together wrote the README.md for the project description.
+•	Also we all thought with Uilliam’s idea to use PHP for our project backend since any of us were familiar from the last semester but yet the decision was left for the next week.
+Week 1 (March 4, 2020)
+•	After the professor had commissioned us to do a project we started getting organized.
+•	We created a team and organized a meeting to discuss the project we needed to take on.
+•	Businesses that had problems were many. after many discussions we managed to do something.
