@@ -1,3 +1,12 @@
+Week 4 (April 6, 2020)
+
+•We are still working on the visual part of the software. 
+
+•I am also working on the research not only for our business but for competitors too because the main idea is to not only help ABC kindergarten but also give it a competitive advantage.
+
+•Together with Amela I'm working on graphs for the front end of the software, defining all the options it will have also graphic issues.
+
+
 Week 3 (April 1, 2020)
 
 •	I revised all the information Uilliam gave to me, for example the kindergarten has 27 employees and 170 kids who attend the institution. They don’t have any existent software that could help them. I also took the parents email address so I could contact them regarding problems they face while being clients of the business.
