@@ -1,1 +1,4 @@
 Welcome to the 0toHero wiki!
+0ToHero is a group that was created to make a software application in order to solve a business problem. The name of the group describes our path in programming and in the business field. 
+In this first meeting we divided the tasks and the roles of each group member. After a brainstorming and discussions, the business that we selected is a kindergarten. During our work we will try to solve the problems of this business regarding both the management financial section. The aim of our project is discover the problems and to come up with a platform that will be useful and usable for the business selected. So, we have decided to make a desktop application. We will use php for our backend developing and css/html/javascript/bootstra/json for the frontend. All data will be processed by SQlite database. Next we divided tasks for the next week which are presented with details in the meeting reports. 
+  
