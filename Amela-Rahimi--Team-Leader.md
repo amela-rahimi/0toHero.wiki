@@ -12,3 +12,10 @@ Also we all supported Uilliam’s idea to use PHP for our project backend since 
 Week 1 (March 4, 2020)
 During the lesion break we decided who will be part of our project team.
 During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea.  My idea was to create a software for a restaurant that could help employees and their issues with inventory. Together we set our project objectives and one of us had to write them down.
+
+Week 4
+Our project now is going through the actual starting process. We have started to project the visual part of our software application. In this meeting as we have highlighted we determined what programming languages we will use for the back end and the front end. 
+Regarding to my duty as the team leader I have already divided the task to everyone and I am coordinating all the team members together to come up with a final product. 
+Furthermore I am analysing the reports from the team members and doing my own research regarding the adaption of this project to a concrete and specific business. Since this application covers so many departments of the business such as: human resources, financial department, personnel and marketing department it is very important to make a analysis of how these departments are being managed right now. I think that using this type of analysis it will be easier to find out the problems that the business is struggling and to come up with the solution in our project. 
+ We aim to make this software application usable and helpful in solving business problems. 
+Together with Sindi Kalo we are preparing graphs and we are drawing the frond end of our project, so all the buttons, the options that our app will have. These drawings we are presenting to Uilliam who is responsible for the back end of the project.  Also I am analysing how this application will develop this business in terms of its profits and in terms of management.
