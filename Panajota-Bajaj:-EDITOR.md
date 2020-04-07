@@ -1,22 +1,25 @@
 
+Week 4 (April 7, 2020) 
+Our project now is going through the real starting process. We have decided about the name of our app, also its appearance. We decided how we will do the communication with parents by connecting our app to whatsapp since it is the easiest and most used way application and also the creation of specific email addresses for the parents where they will get everyday updates. In this meeting as we have highlighted we determined what programming languages we will use for the back end and the front end.
+I am the editor and I am communicating everyday with my team to discuss new ideas and also reporting them. Furthermore I am analysing the reports from the team members together with our team leader who is Amela. 
+Furthermore, after each meeting that we have on thursdays, I prepare the complete report, share it with my team and post it on GitHub.
+
 Week 3 (April 1, 2020)
 I collected  all the information other members of group gave to me about the organization that we are working on making the ideas clear, also checked the reports that were for submission, corrected grammar and writing.  
 For the next week we should all be ready to draw the sketches or graphs for the solution of the software that we are going to create.
 Also finished setting up accounts of github, became familiar with the system and joined to the project repository.
 As we thought last week we would go with PHP for the back end and use csc, html, javascript, bootstrap and json for the frontend . The database used will be SQlite.
+
 Week 2 (March 18, 2020)
 We decided our group name to be 0toHero.
 Taken into consideration each ones ideas we decided to solve problem about a private kindergarten named ABC which is in ownership of Uilliam’s family.
 We decided our roles in the project and mine was client representative. I have to do the editor.
 All together wrote the README.md for the project description.
 Also we all thought with Uilliam’s idea to use PHP for our project backend since any of us were familiar from the last semester but yet the decision was left for the next week.
+
 Week 1 (March 4, 2020)
 During the lesion break we decided who will be part of our project team.
 During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea.  My idea was to create a software for a supermarket that could help employees and their issues with inventory.  It is a local supermarket but with a lot of staff and sometimes they have difficulties with inventory since a lot of products are sold and it takes time to put things back in the shelves.
 Together we set our project objectives and one of us had to write them down.
 
-Week 4 (April 7, 2020) 
-Our project now is going through the real starting process. We have decided about the name of our app, also its appearance. We decided how we will do the communication with parents by connecting our app to whatsapp since it is the easiest and most used way application and also the creation of specific email addresses for the parents where they will get everyday updates. In this meeting as we have highlighted we determined what programming languages we will use for the back end and the front end.
-I am the editor and I am communicating everyday with my team to discuss new ideas and also reporting them. Furthermore I am analysing the reports from the team members together with our team leader who is Amela. 
-Furthermore, after each meeting that we have on thursdays, I prepare the complete report, share it with my team and post it on GitHub.
 
