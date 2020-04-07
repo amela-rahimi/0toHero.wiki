@@ -1,3 +1,5 @@
+Week4 (April 6, 2020)
+Our project is continuing to complete the steps one after the other. We have reached the fourth week of our project. I am continuing to search for information about the best kindergardens systems in the world. We are carefully analyzing them to create a special system, innovation is primary for us. We will create something different from other kindergardens, something special. We are also discussing the creation of a special logo. We need to match the colors for the logo, we need colors that suit the children.
 
 Week 3 (April 1, 2020)
 •	I searched for information for best kindergarden in the world and noticed that they have created software for everyone's benefit.
