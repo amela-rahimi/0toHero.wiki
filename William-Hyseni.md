@@ -1,8 +1,19 @@
-Education ABC was founded by Arjeta Hyseni, in 2010.
-Education ABC SHPK, formerly Qendra ABC is an education institution that prepare kids for school (age 0-6), also an after-school program is available (age 6-12), also last year a software course was added  as a main priority because we as an institution think that technology is beneficial to our kids.
-170 kids attend our institution from age 9-12, 27 employees work in our institution.
-After having  a conversation with my parents, they gave me an idea what kind of software was needed for the business in order to minimize their working hours and be beneficial for them.
-And after searching and thinking i though php would fit the most as main back-end and html/css/js/json would work fine for the front since our team also have a lot of knowledge on the php and the other languages.
+ **Week 1(March 4,2020)**
+• During the lesion break we decided who will be part of our project team.
+• During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea. My idea was to create a software for a supermarket that could help employees and their issues with inventory. It is a local supermarket but with a lot of staff and sometimes they have difficulties with inventory since a lot of products are sold and it takes time to put things back in the shelves.
+• Together we set our project objectives and one of us had to write them down.
+ **Week 2(March 18,2020)**
+• We decided our group name to be 0toHero.
+• Taken into consideration each ones ideas we decided to solve problem about a private kindergarten named ABC which is in ownership of my family.
+• I can provide my team with all the information that is needed in order to finish our project.
+• All together wrote the README.md for the project description.
+• Also we all thought with Uilliam’s idea to use PHP for our project back-end since any of us were familiar from the last semester but yet the decision was left for the next week.
+**Week 3(Aprill 1,2020)**
+• A database with all the information needed is provided to my team mates.
+• After a conversation with the institutions Ceo she provided a list of problems that could be fixed with  software.
+• As we thought last week we would go with PHP for the back end and use csc, html, javascript, bootstrap and json for the frontend . The database used will be SQlite (we might change database).
+**Week 4(Aprill 6,2020)**
+• My team mates are working on visual part of the software while im working on the database and back-end.
+• WE might change the database program from SQlite to Mysql (professor suggestion)
+• A professional gmail (example:wh@educationabc.al) will be created for each customer also a WhatsApp phone number link because most of our customers use WhatsApp. 
 
-Second Wiki
-I'm the main back-end developer in our team, and i decided to go with JS and PHP as back-end since those 2 languages are the most suitable for our app.I'm currently working on back-end, a login page have been created, there's no registration page because the app will be used by one person only and for security reason i decided not to create a registration page, a database of every customers who attend ABC is provided, with every phone number, email and profession and so on, this will help me in developing the database functions, im also planning on creating a professional gmail (example:uh@educationabc.al) for every customer  and an Whatsapp link for every phone number so our customers will get notified for everything. I'm also in touch with the front-end team because we are trying to merge the front-end with back-end.
