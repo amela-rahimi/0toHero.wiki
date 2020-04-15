@@ -1,3 +1,14 @@
+Week 5 (April 15, 2020)
+•Together with Amela this week we will finalize the graphs and sketches needed for the front end, how it will appear to the user.
+
+•We started working divided the work for the Requirments documents.
+
+•I was responsible for the first part of the document  (Executive Summary) and for the second part (Service Description) up until the user characteristics.
+
+•I went through the research data to find the information I needed for the service the kindergarten needed and also other data about the user (in our case the administrator).
+
+
+
 Week 4 (April 6, 2020)
 
 •We are still working on the visual part of the software. 
