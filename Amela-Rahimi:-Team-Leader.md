@@ -1,31 +1,33 @@
 
-Week 1 (March 4, 2020)
-During the lesion break we decided who will be part of our project team.
-During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea.  My idea was to create a software for a restaurant that could help employees and their issues with inventory. Together we set our project objectives and one of us had to write them down.
+Week 5(April 15, 2020)
+The first thing that I did this week is that I assigned duties to each of our team members. The role of each is explained 
+in the meeting report. The roles were assigned via our WhatsApp group and on Wednesday on our meeting in Discord I checked the work of all the team member. During this time I have been available in helping  each team member and finally checking their work results. This week I have been collaborating with Uilliam. By following his job and helping him on programming I have drawn sketches and graphs for one user of our application software. There will be two users, but this week I finally finished only the administrator which I have to emphasise that is our main user who have access basically in everything. In the costumers and in the employees. Since Panajota who is responsible for the documents that are about to be submitted was busy with the main document I collaborated in writing the meeting report of this week. I moderated also the meeting and I have been drawing graphs about the work of every group member together with some notes which I have transmitted to every group member in the meeting. 
 
-Week 2 (March 18, 2020)
-We decided our group name to be 0toHero.
-Taken into consideration each ones ideas we decided to solve problem about a private kindergarten named ABC which is in ownership of Uilliam’s family.
-We decided our roles in the project and my role is the team leader. I had to give to everyone their role to this project. 
-All together wrote the README.md for the project description.
-Also we all supported Uilliam’s idea to use PHP for our project backend since any of us were familiar from the last semester but yet the decision was left for the next week.
+Week 4(April 6, 2020)
 
-Week 3 (April 1, 2020)
-I separated all the tasks to everyone and I am currently supervising their work by asking team members deadlines and reports.
-For the next week we should all be ready to draw the sketches or graphs for the solution.
-Also finished setting up accounts of github, became familiar with the system and joined to the project repository.
-As we thought last week we would go with PHP for the back end and use csc, html, javascript, bootstrap and json for the frontend . The database used will be SQlite.
-
-
-
-Week 4
 Our project now is going through the actual starting process. We have started to project the visual part of our software application. In this meeting as we have highlighted we determined what programming languages we will use for the back end and the front end. 
 Regarding to my duty as the team leader I have already divided the task to everyone and I am coordinating all the team members together to come up with a final product. 
 Furthermore I am analysing the reports from the team members and doing my own research regarding the adaption of this project to a concrete and specific business. Since this application covers so many departments of the business such as: human resources, financial department, personnel and marketing department it is very important to make a analysis of how these departments are being managed right now. I think that using this type of analysis it will be easier to find out the problems that the business is struggling and to come up with the solution in our project. 
  We aim to make this software application usable and helpful in solving business problems. 
 Together with Sindi Kalo we are preparing graphs and we are drawing the frond end of our project, so all the buttons, the options that our app will have. These drawings we are presenting to Uilliam who is responsible for the back end of the project.  Also I am analysing how this application will develop this business in terms of its profits and in terms of management.
 
-Week 5(April 15, 2020)
-The first thing that I did this week is that I assigned duties to each of our team members. The role of each is explained 
-in the meeting report. The roles were assigned via our WhatsApp group and on Wednesday on our meeting in Discord I checked the work of all the team member. During this time I have been available in helping  each team member and finally checking their work results. This week I have been collaborating with Uilliam. By following his job and helping him on programming I have drawn sketches and graphs for one user of our application software. There will be two users, but this week I finally finished only the administrator which I have to emphasise that is our main user who have access basically in everything. In the costumers and in the employees. Since Panajota who is responsible for the documents that are about to be submitted was busy with the main document I collaborated in writing the meeting report of this week. I moderated also the meeting and I have been drawing graphs about the work of every group member together with some notes which I have transmitted to every group member in the meeting. 
+Week 3 (April 1, 2020)
+
+I separated all the tasks to everyone and I am currently supervising their work by asking team members deadlines and reports.
+For the next week we should all be ready to draw the sketches or graphs for the solution.
+Also finished setting up accounts of github, became familiar with the system and joined to the project repository.
+As we thought last week we would go with PHP for the back end and use csc, html, javascript, bootstrap and json for the frontend . The database used will be SQlite.
+
+Week 2 (March 18, 2020)
+
+We decided our group name to be 0toHero.
+Taken into consideration each ones ideas we decided to solve problem about a private kindergarten named ABC which is in ownership of Uilliam’s family.
+We decided our roles in the project and my role is the team leader. I had to give to everyone their role to this project. 
+All together wrote the README.md for the project description.
+Also we all supported Uilliam’s idea to use PHP for our project backend since any of us were familiar from the last semester but yet the decision was left for the next week.
+
+Week 1 (March 4, 2020)
+
+During the lesion break we decided who will be part of our project team.
+During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea.  My idea was to create a software for a restaurant that could help employees and their issues with inventory. Together we set our project objectives and one of us had to write them down.
 
