@@ -1,3 +1,11 @@
+Week 5 
+*This week our team leader Amela , assigned the duties for each group member . 
+* After that we started working for Requirements Documents.
+For every information that I had received from various kindergarten, I have discussed to Team Leader 
+*Me and Mirel, together , we reported the result of our research to Sindi and Panajota .
+*I presented information on the proper creation of human resources system.
+
+
 Week 4 (6 April 2020)
 This week we discussed about software application. Also we found the exact name for desktop application that will be ABC Education. In another hand we make some research to decide which programing languages are we going to use .
 I checked the existing system and I found a lot of problems and I told to the other teammates and now we decided to add some options in our application . 
