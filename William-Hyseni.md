@@ -33,3 +33,9 @@ idea was to create a software for a supermarket that could help employees and th
 
 • A professional gmail (example:wh@educationabc.al) will be created for each customer also a WhatsApp phone number link because most of our customers use WhatsApp. 
 
+**Week 5(Aprill 15,2020)**
+
+• We started working divided the work for the Requirments documents.
+
+•I've been working on back-end and also help my teammates on the front-end also provide any information related to kindergarten that is unknown.
+
