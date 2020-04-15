@@ -5,6 +5,7 @@
 idea was to create a software for a supermarket that could help employees and their issues with inventory. It is a local supermarket but with a lot of staff and sometimes they have difficulties with inventory since a lot of products are sold and it takes time to put things back in the shelves.
 
 • Together we set our project objectives and one of us had to write them down.
+
  **Week 2(March 18,2020)**
 
 • We decided our group name to be 0toHero.
