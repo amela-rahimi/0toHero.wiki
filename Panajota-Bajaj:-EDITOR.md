@@ -1,4 +1,8 @@
-
+Week 5 (April 15, 2020)
+We  divided the work for the Requirments documents.
+I had to do the second part of the requirment documents, from user characteristics to dependecies. (Assumptions, constraints, dependecies). 
+During this phase of the project I had to communicate with Sindi, Mirel and Xhavit because they have done research during these weeks and also to William about the IT specifications, database etc. 
+Also, during this week me and Amela worked on the meeting report since I have the role od editor.
 Week 4 (April 7, 2020) 
 Our project now is going through the real starting process. We have decided about the name of our app, also its appearance. We decided how we will do the communication with parents by connecting our app to whatsapp since it is the easiest and most used way application and also the creation of specific email addresses for the parents where they will get everyday updates. In this meeting as we have highlighted we determined what programming languages we will use for the back end and the front end.
 I am the editor and I am communicating everyday with my team to discuss new ideas and also reporting them. Furthermore I am analysing the reports from the team members together with our team leader who is Amela. 
