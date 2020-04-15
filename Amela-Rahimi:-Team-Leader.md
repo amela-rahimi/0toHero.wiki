@@ -1,5 +1,6 @@
 
 Week 5(April 15, 2020)
+
 The first thing that I did this week is that I assigned duties to each of our team members. The role of each is explained 
 in the meeting report. The roles were assigned via our WhatsApp group and on Wednesday on our meeting in Discord I checked the work of all the team member. During this time I have been available in helping  each team member and finally checking their work results. This week I have been collaborating with Uilliam. By following his job and helping him on programming I have drawn sketches and graphs for one user of our application software. There will be two users, but this week I finally finished only the administrator which I have to emphasise that is our main user who have access basically in everything. In the costumers and in the employees. Since Panajota who is responsible for the documents that are about to be submitted was busy with the main document I collaborated in writing the meeting report of this week. I moderated also the meeting and I have been drawing graphs about the work of every group member together with some notes which I have transmitted to every group member in the meeting. 
 
