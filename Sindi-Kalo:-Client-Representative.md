@@ -18,6 +18,7 @@ Week 6(April 22,2020)
 
 
 Week 5 (April 15, 2020)
+
 •Together with Amela this week we will finalize the graphs and sketches needed for the front end, how it will appear to the user.
 
 •We started working divided the work for the Requirments documents.
