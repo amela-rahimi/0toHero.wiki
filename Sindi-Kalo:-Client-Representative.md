@@ -1,9 +1,13 @@
 Week 6(April 22,2020)
+
 •`This week was all about working on the parts of the Requirements document that was due this week.
+
 
 •We are working on the technical part of the document step by step with the Requirements document and everything it analyses.
 
+
 •I was responsible on the document for the Non-Functional part, starting with user interface, usability, performance and the maintenance part.
+
 
 •I also helped Xhavit and Mirel regarding the last part of the document starting from Standarts Compliance until the end.
 
