@@ -40,3 +40,7 @@ idea was to create a software for a supermarket that could help employees and th
 
 •I've been working on back-end and also help my teammates on the front-end also provide any information related to kindergarten that is unknown.
 
+**Week 6(Aprill 22,2020)**
+•I've been working on database management and on the back-end of the app 
+
+
