@@ -32,3 +32,7 @@ Week 1 (March 4, 2020)
 During the lesion break we decided who will be part of our project team.
 During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea.  My idea was to create a software for a restaurant that could help employees and their issues with inventory. Together we set our project objectives and one of us had to write them down.
 
+week 6(April 22, 2020)
+
+At the beginning of this week, the first thing I did was to assign the duties to everyone. We have reached to a very important part of the project which is to specify every option and button than our application will conatain. So it was very important sharing the duties this week. So, Sindi, Panajota, Xhavit and Mirel split the work for the non functionalities. Sindi had to work on the user interface, usability , performance and the maintenance part. Panajota was responsible about the other System Interface, File Structure and data management . The rest , standards compliance, portability , other non functional requirements and domain was responsibility of Xhavit and Mirel. 
+I did the sketches together with Uilliam and since Uilliam is responsible for coding part we had great interactivity this week. So I had to complete the tables and information regarding Functionalities of the software and of course collaborating with Uilliam. At the end of the week I noted if all the members had completed their duties and evaluated them.
