@@ -1,3 +1,7 @@
+Week 7(April 29, 2020)
+This week we decided to add another user. The third user is the teacher. We added teacher in order to expand the number of facilities in our project. Also after so many discussion we decided to change the platform from desktop application to web based, since it will be used from the parents. We think that being web based will be more efficient since every user will be able to use through mobile. 
+This week I separated the tasks to each of the group members. I draw the rest of sketches for the parent and the teacher. During this time I had a great collaboration with Uilliam, since everything in the sketches will be reflected through programming codes. In the functional requirement part I added the third user. Now, we have 60 requirements. After brainstorming with other members we decided that the teacher will have limited accessibility as it is explained in the document.   At the end of the week I checked also the tasks of each group member and together with Sindi and Panajota I filled some of the user scenarios. 
+
 Week 6(April 22,2020)
 
 `This week was all about working on the parts of the Requirements document that was due this week.
