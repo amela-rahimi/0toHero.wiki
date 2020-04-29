@@ -1,4 +1,5 @@
 Week 7 (April 28, 2020)
+
 • After the group meeting we decided to make functional changes to the software. Now we will have three users so all the previous information needed to be updated.
 
 •I worked on my previous tasks starting on the executive summary and the non-functional part of interface, usability, performance, and maintenance to update them given three users now.
