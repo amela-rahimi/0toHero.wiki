@@ -1,3 +1,7 @@
+WEEK 6
+This week me and Mirel were responsible to do the meeting report . This week Amela and Uilliam worked with sketches and functions while Panajota and Sindi were working for user scenario . At the same time me and Mirel we were responsibility for non functional requirements and domain . We also made some changes in our project, the main thing was that we changed it from desktop application to web application . 
+
+
 Week 5 
 *This week our team leader Amela , assigned the duties for each group member . 
 * After that we started working for Requirements Documents.
