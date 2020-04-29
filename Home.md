@@ -1,5 +1,16 @@
 Welcome to the 0toHero wiki
 
+Week 7(29 April)
+
+ This week we proceeded according to the division of labor. Amela with Uilliam worked with sketches and functions while Sindi, Panajota worked for the users scenario. The other parts as  standards, compliance portability, other non functional requirements and domain was the responsibility of Xhavit and Mirel. We also made changes to the program, updated all requirements since we changed the number of users. Thus now we have: 1- Teacher 2-Admin 3-Parent. We also made other changes. After discussing and brainstorming for a long time, we came to the conclusion that nowadays the smartphone is very useful, so it will be easier for parents to use the application. So, from the desktop application we changed it to a web based platform. This is quite important because building a web based platform allows us to make some changes in the sketches also. While working on the document we also discussed the security of the software regarding the authentication and authenticity of it.The rest Xhvit and Mirel have to coordinate and help each other with the non functionalities part. 
+
+Week 6(22 April)
+
+We continued working on the Requirements Document which was due this week. 
+ We divided the work between us, Amela and Uilliam were responsible about the Third Part/ Functionality
+ Sindi, Panajota, Xhavit and Mirel split the work for the non functionalities. Sindi had to work on the user interface, usability , performance and the maintenance part. Panajota was responsible about the other System Interface, File Structure and data management . The rest , standards compliance, portability , other non functional requirements and domain was the responsibility of Xhavit and Mirel. We had to help each other through all the steps. 
+ Also while working on the document we took decisions about the security of the software regarding the authentication and authenticity of it. Also had to figure out several technical parts , like the downtime of the software , the throughput and other elements which we have to avoid to have a good project.
+Tasks assigned were as we decided during the phone call: Uilliam and Amela had to complete the tables and information regarding Functionalities of the software. Since Uilliam is the tester he had the responsibility to check on all the document for the technical information we should provide in case we add something wrong. The rest Sindi, Panajota, Xhavit and Mirel have to coordinate and help each other with the non functionalities. Several issues like Accounting aren’t part of the project and at the moment are not done. If we decide to change something we will update the information.
 
 
 Week 4-5
