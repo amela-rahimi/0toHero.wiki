@@ -1,3 +1,8 @@
+Week 7 (April 28, 2020)
+• After the meeting we had a discussion we made some important changes.
+We created the app with three users: 1-Admin, 2-Parent, 3-Teache
+• I have worked in my previous assignments starting with the executive summary and the non-functional part of the interface
+• We also worked on the idea that it should be internet-based and not Windows-based, so the difference is from desktop app to web app
 
 Week 6 (April 22, 2020)
 • This week we are working on the parts of the Requirements document that were to come this week.
