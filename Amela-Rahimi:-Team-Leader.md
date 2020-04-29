@@ -1,3 +1,11 @@
+Week 6(April 22,2020)
+
+`This week was all about working on the parts of the Requirements document that was due this week.
+The first thing I did was to share the specific tasks to every team member but we were still working together on the technical part of the document step by step with the Requirements document and everything it analyses.
+
+I was responsible for the document for the Functional Requirement part. I had to explain each user, and their functionalities, their accessibilities to our application system. We are adding new elements in our application system so, the sketches are changing every week. 
+I helped the rest of the group members to complete their tasks and I also checked their work at the end of the meeting
+
 
 Week 5(April 15, 2020)
 
