@@ -43,7 +43,7 @@ idea was to create a software for a supermarket that could help employees and th
 •I've been working on database management and on the back-end of the app 
 
 
-**Week 6(Aprill 22,2020)**
+**Week 7(Aprill 29,2020)**
 
 •We decided to switch from desktop app to web-based because we will have multiple users and some of our customers and employees mostly use smartphones  and to make it easier for them web-based is the best choice, we will make our web visible on phone and very easy to use!
 
