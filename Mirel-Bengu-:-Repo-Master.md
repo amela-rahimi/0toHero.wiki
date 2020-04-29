@@ -1,3 +1,13 @@
+Week 7 (April 28, 2020)
+• After the meeting we had a discussion we made some important changes.
+We created the app with three users: 1-Admin, 2-Parent, 3-Teache
+• I have worked in my previous assignments starting with the executive summary and the non-functional part of the interface
+• We also worked on the idea that it should be internet-based and not Windows-based, so the difference is from desktop app to web app
+Week 6 (April 22, 2020)
+• This week we are working on the parts of the Requirements document that were to come this week.
+• We are working on the technical part of the document step by step with the Request document and everything it analyzes.
+• I was responsible for the document for the Non-Functional part.
+• I also worked with Xhavit on the last part of the document starting from Compliance with Standards to the end.
 Week5 (April 15, 2020)
 •We started working divided the work for the Requirments documents.
 •I also discussed with the members of the group about the information I had received from various kindergarten.
