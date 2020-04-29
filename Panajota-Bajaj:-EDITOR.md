@@ -1,3 +1,16 @@
+Week 7 (April 28, 2020)
+After the group meeting we decided to make functional changes to the software. Now we will have three users so all the previous information needed to be updated.
+We made another decision that it should be web-based and not windows-based, so we had to update the previous data on the Requirments Document.
+I worked with Sindi on the task we had this week, User Scenarios and analyzed and wrote the possible scenarios for the options the web page will provide to the users.
+
+
+Week 6 (April 22,2020)
+This week, like the last one we all worked on the parts of the Requirements document. 
+I was responsible for the document for the Non-Functional part.
+Furthermore, I was responsible for the meeting report that we have every week.
+ I had to gather information from each member of the group and be really careful with it since we are adding and changing elements in our application system so everything is changing. 
+
+
 Week 5 (April 15, 2020)
 We  divided the work for the Requirments documents.
 I had to do the second part of the requirment documents, from user characteristics to dependecies. (Assumptions, constraints, dependecies). 
