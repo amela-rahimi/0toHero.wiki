@@ -24,13 +24,11 @@ idea was to create a software for a supermarket that could help employees and th
 
 • After a conversation with the institutions Ceo she provided a list of problems that could be fixed with  software.
 
-• As we thought last week we would go with PHP for the back end and use csc, html, javascript, bootstrap and json for the frontend . The database used will be SQlite (we might change database).
+• As we thought last week we would go with PHP for the back end and use css, html, javascript, bootstrap and json for the frontend . The database used will be Plesk Database (we might change database).
 
 **Week 4(Aprill 6,2020)**
 
 • My team mates are working on visual part of the software while im working on the database and back-end.
-
-• WE might change the database program from SQlite to Mysql (professor suggestion)
 
 • A professional gmail (example:wh@educationabc.al) will be created for each customer also a WhatsApp phone number link because most of our customers use WhatsApp. 
 
@@ -44,4 +42,13 @@ idea was to create a software for a supermarket that could help employees and th
 
 •I've been working on database management and on the back-end of the app 
 
+
+**Week 6(Aprill 22,2020)**
+
+•We decided to switch from desktop app to web-based because we will have multiple users and some of our customers and employees mostly use smartphones  and to make it easier for them web-based is the best choice, we will make our web visible on phone and very easy to use!
+
+•I'm facing problems with the create of gmail accounts because if we use G-Suite service it will cost approximately 990 Euro per month for all the users in our institution so i will  continue my research to find another way and ask for further assistance.
+
+
+ 
 
