@@ -1,4 +1,17 @@
-Week 6(April 22,2020)
+Week 7 (April 28, 2020)
+• After the group meeting we decided to make functional changes to the software. Now we will have three users so all the previous information needed to be updated.
+
+•I worked on my previous tasks starting on the executive summary and the non-functional part of interface, usability, performance, and maintenance to update them given three users now.
+
+•We also worked on the idea that it should be web-based and not windows-based, so either for this fact I updated the previous data on the Requirments Document.
+
+•And lastly I worked with Panajota on the task we had this week, User Scenarios and analyzed and wrote the possible scenarios for the options the web page will provide to the users.
+
+
+
+
+
+Week 6(April 22, 2020)
 
 •`This week was all about working on the parts of the Requirements document that was due this week.
 
@@ -6,10 +19,10 @@ Week 6(April 22,2020)
 •We are working on the technical part of the document step by step with the Requirements document and everything it analyses.
 
 
-•I was responsible on the document for the Non-Functional part, starting with user interface, usability, performance and the maintenance part.
+•I was responsible for the document for the Non-Functional part, starting with the user interface, usability, performance, and the maintenance part.
 
 
-•I also helped Xhavit and Mirel regarding the last part of the document starting from Standarts Compliance until the end.
+•I also helped Xhavit and Mirel regarding the last part of the document starting from Standards Compliance until the end.
 
 
 
