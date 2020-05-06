@@ -1,4 +1,5 @@
 Week 8 (May 05, 2020)
+
 • In the meeting we discussed and decided to add two more users to the web application, which are employees, the economist, and the psychologist.
 
 •I had to continue working with the possible user scenarios this week, updating the previous cases and adding new ones for the economist and psychologist, based on the sketches we did.
