@@ -1,4 +1,5 @@
 Welcome to the 0toHero wiki
+
 Week 8 (06 May)
 
 This week during the meeting we decided to add two new users to the software, which are the economist and the psychologist of the kindergarten, meaning two more employees added two the system. Amela worked on the new sketches and functional requirements for these two new users, Uilliam is going through the visual representation of the project focusing more on the back end side. The meeting report this week is prepared from Xhavit and Mirel again and they had to go over their previous task to update the information about the new users. Since we added the economist to the software, managing to create him access and account the information about the accounting side of the project changed too. Sindi and Panajota had the duty of going through Use Scenarios and especially Use Cases. After they finish with the last week's user scenarios and the possible cases, Sindi will work with the diagrams of User Cases and Panajota has to start working on the User Case Extended. We will manage to communicate with each other about all the information needed and provide help to each other.
