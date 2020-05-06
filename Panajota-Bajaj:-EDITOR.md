@@ -1,3 +1,8 @@
+Week 8(May 6, 2020)
+ This week we decided to add two other users,the economist and the psychologist. I was responsible for doing the user scenarios for these two new users that are going to use the application.
+I tried to find a way in order to make this app useful for the economist which is responsible person for every economic transaction happening in the kindergarten.
+Also, I made the two documents that the economist is going to use for the bookkeeping and tax calculation for every month since ABC education is a large enterprise accoring to the Albanian Fiscal Law ( CF>15.000.000).
+
 Week 7 (April 28, 2020)
 After the group meeting we decided to make functional changes to the software. Now we will have three users so all the previous information needed to be updated.
 We made another decision that it should be web-based and not windows-based, so we had to update the previous data on the Requirments Document.
