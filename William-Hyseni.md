@@ -49,6 +49,10 @@ idea was to create a software for a supermarket that could help employees and th
 
 •I'm facing problems with the create of gmail accounts because if we use G-Suite service it will cost approximately 990 Euro per month for all the users in our institution so i will  continue my research to find another way and ask for further assistance.
 
+Week 8(may 6,2020)
+
+•G-Suite problem solved now we can create multiple professional emails for free using G-suite service.
+•Added Economist and Psychologists as users.
 
  
 
