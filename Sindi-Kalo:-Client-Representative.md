@@ -1,3 +1,16 @@
+Week 8 (May 05, 2020)
+• In the meeting we discussed and decided to add two more users to the web application, which are employees, the economist, and the psychologist.
+
+•I had to continue working with the possible user scenarios this week, updating the previous cases and adding new ones for the economist and psychologist, based on the sketches we did.
+
+•Also I worked with the Use Cases and the diagrams for each of the users, creating a profile for each role and adding all the options they can perform on the software.
+
+•Based on our previous work we had to update the information for the new users.
+
+
+
+
+
 Week 7 (April 28, 2020)
 
 • After the group meeting we decided to make functional changes to the software. Now we will have three users so all the previous information needed to be updated.
