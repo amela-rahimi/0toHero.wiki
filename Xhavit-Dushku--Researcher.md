@@ -1,3 +1,7 @@
+WEEK 7 
+As last week , me and Mirel were responsible to do the meeting report . This week we added "the economist " as the other user. Amela and Uilliam was responsible for this.  Panajota and Sindi have worked with user scenarios
+.Also , we were working for the project from the beginning and made some small changes.
+
 WEEK 6
 This week me and Mirel were responsible to do the meeting report . This week Amela and Uilliam worked with sketches and functions while Panajota and Sindi were working for user scenario . At the same time me and Mirel we were responsibility for non functional requirements and domain . We also made some changes in our project, the main thing was that we changed it from desktop application to web application . 
 
