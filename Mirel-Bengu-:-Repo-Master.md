@@ -1,3 +1,7 @@
+Week 8 (May 05, 2020)
+At this week's meeting we came across some changes.We had to update the information for new users.
+I also took care of this week's meeting report this week.
+
 Week 7 (April 28, 2020)
 • After the meeting we had a discussion we made some important changes.
 We created the app with three users: 1-Admin, 2-Parent, 3-Teache
