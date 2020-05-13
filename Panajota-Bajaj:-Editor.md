@@ -1,3 +1,7 @@
+Week 9(May 13, 2020)
+In this meeting we discussed about data flow diagrams and user extended cases in the requirement documents.
+I helped Sindi with user scenarios and also started to learn more about Data Flow Diagrams which will be ready for next week.
+
 Week 8(May 6, 2020)
  This week we decided to add two other users,the economist and the psychologist. I was responsible for doing the user scenarios for these two new users that are going to use the application.
 I tried to find a way in order to make this app useful for the economist which is responsible person for every economic transaction happening in the kindergarten.
