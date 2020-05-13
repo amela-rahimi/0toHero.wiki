@@ -2,11 +2,10 @@
 
 •Front-end visual aspect improved now is visible on most mobile devices!
 
-•Back-end no errors.
+•Back-end having some issues merging with database will be fixed soon.
 
-•Database management no errors.
+•Database management still working on it.
 
-•Though of adding a new section for admin (new registrations) where he can register the newcomers and save their data!
 
 **Week 8(May 6,2020)**
 
