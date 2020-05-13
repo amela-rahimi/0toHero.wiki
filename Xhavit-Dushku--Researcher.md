@@ -1,3 +1,7 @@
+WEEK 8 
+This week me and Mirel did the same job as last two weeks . We did meeting report and helped the other group members for the topics that we discussed this week .The main topics that we discused and worked on them were data flow diagrams and use extended requirements. 
+
+
 WEEK 7 
 As last week , me and Mirel were responsible to do the meeting report . This week we added "the economist " as the other user. Amela and Uilliam was responsible for this.  Panajota and Sindi have worked with user scenarios
 .Also , we were working for the project from the beginning and made some small changes.
