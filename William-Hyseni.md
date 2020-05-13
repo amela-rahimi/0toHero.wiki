@@ -1,4 +1,13 @@
- **Week 8(may 6,2020)**
+  **Week 9(May 13,2020)**
+•Front-end visual aspect improved now is visible on most mobile devices!
+
+•Back-end no errors.
+
+•Database management no errors.
+
+•Though of adding a new section for admin (new registrations) where he can register the newcomers and save their data!
+
+**Week 8(May 6,2020)**
 
 •G-Suite problem solved now we can create multiple professional emails for free using G-suite service.
 •Added Economist and Psychologists as users.
