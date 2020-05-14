@@ -1,4 +1,4 @@
-Week 9 (May 14,2020)
+Week 9 (May 09,2020)
 This week we were more focused on the database and in fulfilling the user scenarios and the use cases extended. The first thing I did as the beginning of each week was to spread the tasks to all team members. i filled the Use case extended scenarios which Panjota started the previous week for the 5 users that we have. Based on sketches and on the user requirements this process was easier. Furthermore I collaborated with Uilliam and we built a raft database which will bee completed the next week. Together with Panajota and Sindi we analysed the data flow diagrams and we actually started from the data flow diagram 0. The other levels of diagrams will be completed next week also. At the eend of the week I moderated the meeting and I checked the tasks of everyone.
 
 
