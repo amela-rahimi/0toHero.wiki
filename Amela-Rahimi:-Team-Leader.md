@@ -1,3 +1,7 @@
+week 9 (May 14,2020)
+This week we were more focused on the database and in fulfilling the user scenarios and the use cases extended. The first thing I did as the beginning of each week was to spread the tasks to all team members. i filled the Use case extended scenarios which Panjota started the previous week for the 5 users that we have. Based on sketches and on the user requirements this process was easier. Furthermore I collaborated with Uilliam and we built a raft database which will bee completed the next week. Together with Panajota and Sindi we analysed the data flow diagrams and we actually started from the data flow diagram 0. The other levels of diagrams will be completed next week also. At the eend of the week I moderated the meeting and I checked the tasks of everyone.
+
+
 Week 8 (May 06,2020)
 This week we decided to add two other users: the psychologist and the economist. Economist will be responsible for transaction and managing the economical issue whereas the psychologist is responsible  for reporting the mental health of the children. This week I assigned  tasks to every group member. I did sketched for the two users that we added. I completed the functional requirements and updated the project as a whole. I collaborated with Uilliam because everything in the sketches will be reflected to buttons in the system. I helped Panajota also to make some examples of the way that the economist calculates the VAT.
 At the end of the week I gave to all the team members feedback for their work.
@@ -47,8 +51,3 @@ Week 1 (March 4, 2020)
 
 During the lesion break we decided who will be part of our project team.
 During that time we also brainstormed a bit about several business ideas and solutions. Everyone gave their idea.  My idea was to create a software for a restaurant that could help employees and their issues with inventory. Together we set our project objectives and one of us had to write them down.
-
-week 6(April 22, 2020)
-
-At the beginning of this week, the first thing I did was to assign the duties to everyone. We have reached to a very important part of the project which is to specify every option and button than our application will conatain. So it was very important sharing the duties this week. So, Sindi, Panajota, Xhavit and Mirel split the work for the non functionalities. Sindi had to work on the user interface, usability , performance and the maintenance part. Panajota was responsible about the other System Interface, File Structure and data management . The rest , standards compliance, portability , other non functional requirements and domain was responsibility of Xhavit and Mirel. 
-I did the sketches together with Uilliam and since Uilliam is responsible for coding part we had great interactivity this week. So I had to complete the tables and information regarding Functionalities of the software and of course collaborating with Uilliam. At the end of the week I noted if all the members had completed their duties and evaluated them.
