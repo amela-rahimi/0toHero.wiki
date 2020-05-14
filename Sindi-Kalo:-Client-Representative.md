@@ -1,4 +1,11 @@
-Week 9
+Week 9 (May 09, 2020)
+
+•During this week's meeting, we decided to work individually and finish the requirement document. First, we had to finish the previous tasks we had from last week, making the last update and work on the new diagrams.
+
+•I worked on finishing the Use Cases for each of our users. From the previous week, I had done only the administrator cases and the parent and this week had to finish up with the other employee: economist and psychologist and also the teacher.
+
+•Then I finished the Use Cases from 1 to 6 in diagram form. Beside each personal diagram for the users, I worked for the General Diagram which included the 5 users, and each of their tasks and buttons on the web application. Also, some of them share the same buttons or are correlated to each other so the correlations needed to be done.
+
 
 
 
