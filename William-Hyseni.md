@@ -1,4 +1,12 @@
-  **Week 9(May 13,2020)**
+**Week 10(May 20,2020)**
+
+•Front-end  Added new visual effects.
+
+•Back-end facing problems with file and image upload will be fixed soon!
+
+•Database Main database provided might add new tables in future.
+
+**Week 9(May 13,2020)**
 
 •Front-end visual aspect improved now is visible on most mobile devices!
 
