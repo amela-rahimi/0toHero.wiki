@@ -1,3 +1,5 @@
+Java 9 (09 maj 2020)
+During this week we dealt with the work individually in charge, I also together with Xhavit took care of the meeting report and we responded with the help of the group members.
 Week 8 (May 05, 2020)
 At this week's meeting we came across some changes.We had to update the information for new users.
 I also took care of this week's meeting report this week.
