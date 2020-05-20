@@ -1,3 +1,7 @@
+WEEK 10
+This week was little bit busy because we finished the database. Me and Mirel we took care mostly for the meeting report also helping girls with diagrams.We are also all together dedicated to the program
+that the professor told us while working with this program.
+
 WEEK 8 
 This week me and Mirel did the same job as last two weeks . We did meeting report and helped the other group members for the topics that we discussed this week .The main topics that we discused and worked on them were data flow diagrams and use extended requirements. 
 
