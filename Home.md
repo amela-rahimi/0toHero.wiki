@@ -1,8 +1,5 @@
 Welcome to the 0toHero wiki
 
-Week 11 (17 May)
-This week has been dedicated to diagrams. The last week we began the Data Flow Diagrams and also the database system. This week we finished the data flow diagrams. Me and Sindi, we both worked in checking and again and finalising the data flow diagrams in level 0, level 1, and level 2 for five users that we have: Administrator, Parent, Teacher, Psychologist and Economist. Meanwhile Panajota was working with Mirel and Xhavit for finalising collaboration diagrams and sequence diagrams. I also collaborated with Uilliam in building database tables. At the end of the week I checked the tasks assigned to each members of our group. 
-
 Week 10 (20 May)
 During this week we worked mostly on the diagrams on the requirements side. Uilliam was responsible for the database and the tables and he finished the databases. While Amela and Sindi worked on the DFD sketches and diagrams. Panajota worked with collaboration and sequence diagrams. Xhavit and Mirel took care of the details, they made the meeting report of this week and they helped other members of the group in their duties.
 
