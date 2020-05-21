@@ -1,3 +1,9 @@
+Welcome to the 0toHero wiki
+
+Week 10 (17 May)
+This week has been dedicated to diagrams. The last week we began the Data Flow Diagrams and also the database system. This week we finished the data flow diagrams. Me and Sindi, we both worked in checking and again and finalising the data flow diagrams in level 0, level 1, and level 2 for five users that we have: Administrator, Parent, Teacher, Psychologist and Economist. Meanwhile Panajota was working with Mirel and Xhavit for finalising collaboration diagrams and sequence diagrams. I also collaborated with Uilliam in building database tables. At the end of the week I checked the tasks assigned to each members of our group. 
+
+
 Week 9 (May 09,2020)
 This week we were more focused on the database and in fulfilling the user scenarios and the use cases extended. The first thing I did as the beginning of each week was to spread the tasks to all team members. i filled the Use case extended scenarios which Panjota started the previous week for the 5 users that we have. Based on sketches and on the user requirements this process was easier. Furthermore I collaborated with Uilliam and we built a raft database which will bee completed the next week. Together with Panajota and Sindi we analysed the data flow diagrams and we actually started from the data flow diagram 0. The other levels of diagrams will be completed next week also. At the eend of the week I moderated the meeting and I checked the tasks of everyone.
 
