@@ -1,6 +1,6 @@
 Week 10(May 20, 2020)
 This week was all about requirements and especially the diagrams. Amela, Sindi & I worked on different types of diagrams. 
-I was responsible for Collaboration and Sequence Diagrams. I finished the collaboration and have also started to work on sequence but they are not ready yet.
+I was responsible for Collaboration and Sequence Diagrams. I finished the collaboration and have also started to work on sequence but they are not ready yet. Everything will be finished next week so we are trying hard in order to do everything according to the deadline.
 
 Week 9(May 13, 2020)
 In this meeting we discussed about data flow diagrams and user extended cases in the requirement documents.
