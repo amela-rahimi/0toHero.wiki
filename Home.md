@@ -1,8 +1,10 @@
 Welcome to the 0toHero wiki
 
+Week 10 (20 May)
+During this week we worked mostly on the diagrams on the requirements side. Uilliam was responsible for the database and the tables and he finished the databases. While Amela and Sindi worked on the DFD sketches and diagrams. Panajota worked with collaboration and sequence diagrams. Xhavit and Mirel took care of the details, they made the meeting report of this week and they helped other members of the group in their duties.
 
 Week 9 (13 May)
-This week during the meeting we decided to divide the labor as follows. William has been working  on the Database that is really important for our system, Sindi has been working on users' scenarios with Panajota. Amela is continuing with the use cases extended that Panajota started last week. Panajota has been studying more about Data Flow Diagrams which will be completely ready next week. The meeting report this week is prepared from Xhavit and Mirel again and they had to communicate carefully with each of us in order to have a complete report about workflow in our project. We will manage to communicate with each other about all the information needed and provide help to each other.
+This week during the meeting we decided to divide the labor as follows. William has been working on the Database that is really important for our system, Sindi has been working on users' scenarios with Panajota. Amela is continuing with the use cases extended that Panajota started last week. Panajota has been studying more about Data Flow Diagrams which will be completely ready next week. The meeting report this week is prepared from Xhavit and Mirel again and they had to communicate carefully with each of us in order to have a complete report about workflow in our project. We will manage to communicate with each other about all the information needed and provide help to each other.
 
 
 
