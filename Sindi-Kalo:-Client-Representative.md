@@ -1,3 +1,11 @@
+Week 10 (May 20, 2020)
+
+•We had decided from the last week to work on the diagrams of the requirements document, and somehow our duties were divided already. I had to work with the DFD diagrams on drawio browser.
+
+•After working with each of the diagrams we had we managed to do the meeting report on the 20th because we thought it would be better if we worked the diagrams first and then checked with each other.
+
+•We gave ideas to each other at the meeting and tried to help out or correct things that we thought were wrong.
+
 Week 9 (May 09, 2020)
 
 •During this week's meeting, we decided to work individually and finish the requirement document. First, we had to finish the previous tasks we had from last week, making the last update and work on the new diagrams.
