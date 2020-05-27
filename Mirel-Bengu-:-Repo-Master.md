@@ -1,8 +1,8 @@
-Java 10 (20 maj 2020)
+Week 10 (20 maj 2020)
 This week we dealt with the diagrams, also we dealt with the program that the professor said.Also this week I took care of the meeting report.We also discussed a lot about the project and helping each other when needed.
 
 
-Java 9 (09 maj 2020)
+Week 9 (09 maj 2020)
 During this week we dealt with the work individually in charge, I also together with Xhavit took care of the meeting report and we responded with the help of the group members.
 Week 8 (May 05, 2020)
 At this week's meeting we came across some changes.We had to update the information for new users.
