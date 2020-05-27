@@ -1,3 +1,6 @@
+WEEK11
+This week my duty was to make the meeting report as three times in a row . also another important duty was to recheck the document from the beginning and I saw that there wasnt any problem . Also I helped girls with diagrams .
+
 WEEK 10
 This week was little bit busy because we finished the database. Me and Mirel we took care mostly for the meeting report also helping girls with diagrams.We are also all together dedicated to the program
 that the professor told us while working with this program.
