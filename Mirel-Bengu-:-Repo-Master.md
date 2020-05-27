@@ -1,8 +1,11 @@
-Week 10 (20 maj 2020)
+Week 11 (27 may 2020)
+We have checked the entire document from start to finish. The care for the project continues and like every week, Xhavit and I took care of the meeting report. We also take care to help each other get everything done in the best possible way.
+
+Week 10 (20 may 2020)
 This week we dealt with the diagrams, also we dealt with the program that the professor said.Also this week I took care of the meeting report.We also discussed a lot about the project and helping each other when needed.
 
 
-Week 9 (09 maj 2020)
+Week 9 (09 may 2020)
 During this week we dealt with the work individually in charge, I also together with Xhavit took care of the meeting report and we responded with the help of the group members.
 Week 8 (May 05, 2020)
 At this week's meeting we came across some changes.We had to update the information for new users.
