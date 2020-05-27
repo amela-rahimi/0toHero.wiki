@@ -1,3 +1,9 @@
+Week 11 (May 27, 2020)
+We had decided from the last week to finish working on the diagrams and also of the requirements document.
+ I had to work with the Activity State Diagrams and Sequence Diagrams on draw.io .
+After working with each of the diagrams we had we talk to each member and checked them with each other.
+We gave ideas to each other at the meeting and tried to help out or correct things that we thought were wrong.
+
 Week 10(May 20, 2020)
 This week was all about requirements and especially the diagrams. Amela, Sindi & I worked on different types of diagrams. 
 I was responsible for Collaboration and Sequence Diagrams. I finished the collaboration and have also started to work on sequence but they are not ready yet. Everything will be finished next week so we are trying hard in order to do everything according to the deadline.
