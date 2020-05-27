@@ -1,3 +1,13 @@
+Week 11 (May 27, 2020)
+
+•During this week's meeting, we divided the last diagrams we had to work on in order to finish them before May 31st. I together with Amela had to finish the Component, Deployment, ERD, Class and Object diagrams. 
+
+•Together with Amela we divided the work in a way that each of us would work on the same diagram but in the end, we would correct each other to come up with the best versions of our diagrams. After finalizing them in hard copy we worked on Draw Io to give the final versions of them.
+
+•Also we had to check once again all the Requirement Document data and update the information if we had made any change during the weeks. I had to review all the Requirement Document data I was responsible for since the beginning of the project.
+
+
+
 Week 10 (May 20, 2020)
 
 •We had decided from the last week to work on the diagrams of the requirements document, and somehow our duties were divided already. I had to work with the DFD diagrams on drawio browser.
