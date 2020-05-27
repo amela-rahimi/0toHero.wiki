@@ -1,3 +1,11 @@
+**Week 11(May 27,2020)**
+
+•Front-End no improves, searching for new visual effects to add.
+
+•Back-end file & image upload fixed!
+
+•Searching for new ways to make the code more beautiful and lighter in the future !  
+
 **Week 10(May 20,2020)**
 
 •Front-end  Added new visual effects.
