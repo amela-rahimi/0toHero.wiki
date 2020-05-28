@@ -1,5 +1,7 @@
 Welcome to the 0toHero wiki
 
+This week was a little bit busy because we made a lot of work. Guys: Xhavit and Mirel, made the meeting report and rechecked the document from the beginning including requirements that were necessary. Panajota reached out finishing the collaboration and activity diagrams also state diagrams. The sequence diagrams were started the last week and this week we finished them also. Amela and Sindi took care for other diagrams such as class diagrams, object diagram, ERD diagrams, deployment diagrams. William finished the database schema. 
+
 Week 10 (20 May)
 During this week we worked mostly on the diagrams on the requirements side. Uilliam was responsible for the database and the tables and he finished the databases. While Amela and Sindi worked on the DFD sketches and diagrams. Panajota worked with collaboration and sequence diagrams. Xhavit and Mirel took care of the details, they made the meeting report of this week and they helped other members of the group in their duties.
 
