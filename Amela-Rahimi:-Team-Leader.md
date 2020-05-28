@@ -1,5 +1,8 @@
 Welcome to the 0toHero wiki
 
+Week 11 (27 May)
+This week we worked in diagrams and finishing the document. Me with Sindi we worked on different types of diagrams. Firstly, we worked in class diagrams and object diagrams since they are related with each other. For making these diagrams we focused on extended use cases and then on sketches. We worked on ER Diagrams where we identified the relationships between users. For providing graphical information on technical part we worked on deployment diagrams also in component diagrams. I checked Uilliam's work who w3as working in database schemas this week and also working with the technical part. At the end we all collaborated in each other work and we were all available for one another by helping and supporting each other's work.
+ 
 Week 10 (17 May)
 This week has been dedicated to diagrams. The last week we began the Data Flow Diagrams and also the database system. This week we finished the data flow diagrams. Me and Sindi, we both worked in checking and again and finalising the data flow diagrams in level 0, level 1, and level 2 for five users that we have: Administrator, Parent, Teacher, Psychologist and Economist. Meanwhile Panajota was working with Mirel and Xhavit for finalising collaboration diagrams and sequence diagrams. I also collaborated with Uilliam in building database tables. At the end of the week I checked the tasks assigned to each members of our group. 
 
