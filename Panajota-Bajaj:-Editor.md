@@ -51,7 +51,7 @@ As we thought last week we would go with PHP for the back end and use csc, html,
 Week 2 (March 18, 2020)
 We decided our group name to be 0toHero.
 Taken into consideration each ones ideas we decided to solve problem about a private kindergarten named ABC which is in ownership of Uilliam’s family.
-We decided our roles in the project and mine was client representative. I have to do the editor.
+We decided our roles in the project. I have to do the editor.
 All together wrote the README.md for the project description.
 Also we all thought with Uilliam’s idea to use PHP for our project backend since any of us were familiar from the last semester but yet the decision was left for the next week.
 
