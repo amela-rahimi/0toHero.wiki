@@ -1,3 +1,27 @@
+Week 14 (June 17, 2020)
+
+
+•We are still working on the database to finalize it this week. We updated the tables according to the information on the Requirement Document and the ER diagram.
+
+•The work on the front-end is almost done but still, we are working on last-minute changes and also on finalizing the whole project and the code.
+
+Week 13 (June 9, 2020)
+
+•This week we worked mostly on creating the database for the web application with the help of Uilliam.
+
+
+•Also we are still working on the front-end where each of us has to adapt and update information about the kindergarten on the pages of web application.
+
+Week 12 (June 3, 2020)
+
+•After consulting with the professor the previous week we decided to update the Component diagram with the needed changes.
+
+
+•In the group meeting, we brainstormed and finalized the way the web application will be looking and gave each task to write about the final looking version of the page.
+
+•I last checked my part of the work in the Requirement document for needed changes and updates.
+
+
 Week 11 (May 27, 2020)
 
 •During this week's meeting, we divided the last diagrams we had to work on in order to finish them before May 31st. I together with Amela had to finish the Component, Deployment, ERD, Class and Object diagrams. 
